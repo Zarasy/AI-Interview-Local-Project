@@ -1,0 +1,1552 @@
+{
+  "version": "1.0",
+  "language": "en",
+  "purpose": "Grounded seed questions and grading anchors for AI-generated entry-level business interview questions. Not official exam questions.",
+  "knowledge_base_version": "0.2",
+  "questions": [
+    {
+      "id": "Q01",
+      "difficulty": "basic",
+      "primary_topic": "KB01",
+      "source_ids": [
+        "KB01"
+      ],
+      "prompt": "How do pretraining, post-training and inference differ, and why does that matter when using an AI assistant at work?",
+      "expected_concepts": [
+        "Pretraining learns next-token patterns in model parameters",
+        "Post-training shapes assistant behaviour",
+        "Inference uses trained parameters to generate a response"
+      ],
+      "application_target": "Explain why chatting with a model does not normally retrain its weights.",
+      "common_misconception": "Every new chat immediately trains the model.",
+      "review_links": [
+        {
+          "id": "KB01",
+          "topic": "Deep dive into LLMs (Karpathy)",
+          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI"
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "difficulty": "basic",
+      "primary_topic": "KB02",
+      "source_ids": [
+        "KB02"
+      ],
+      "prompt": "What are Anthropic's four core properties of generative AI, and why should you verify its answers?",
+      "expected_concepts": [
+        "Next-token prediction generates plausible continuations",
+        "Knowledge and working memory are distinct and limited",
+        "Steerability is instruction-following with limitations"
+      ],
+      "application_target": "Connect the properties to calibrated verification for a real task.",
+      "common_misconception": "Fluent or confident answers are always reliable.",
+      "review_links": [
+        {
+          "id": "KB02",
+          "topic": "AI capabilities and limitations (Anthropic Academy)",
+          "url": "https://www.coursera.org/learn/ai-capabilities-and-limitations"
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "difficulty": "basic",
+      "primary_topic": "KB03",
+      "source_ids": [
+        "KB03"
+      ],
+      "prompt": "Explain what an LLM does and how it generates an answer to a business question.",
+      "expected_concepts": [
+        "Learns patterns from large training data",
+        "Text is represented by tokens and predicted sequentially",
+        "Model outputs are conditioned on available input"
+      ],
+      "application_target": "Explain why factual business claims need checking.",
+      "common_misconception": "An LLM is a database that retrieves exact stored answers.",
+      "review_links": [
+        {
+          "id": "KB03",
+          "topic": "How LLMs work",
+          "url": "https://www.youtube.com/watch?v=5sLYAQS9sWQ"
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "difficulty": "basic",
+      "primary_topic": "KB04",
+      "source_ids": [
+        "KB04"
+      ],
+      "prompt": "What is the difference between AI, machine learning, deep learning and generative AI? Give a business example.",
+      "expected_concepts": [
+        "AI is the broader category and ML learns from data",
+        "Deep learning uses layered neural networks",
+        "Generative AI creates content rather than solely predicting labels"
+      ],
+      "application_target": "Give a correctly categorized use case such as churn prediction or drafting.",
+      "common_misconception": "All AI is generative AI.",
+      "review_links": [
+        {
+          "id": "KB04",
+          "topic": "AI, ML, deep learning and generative AI",
+          "url": "https://www.youtube.com/watch?v=qYNweeDHiyU"
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "difficulty": "basic",
+      "primary_topic": "KB05",
+      "source_ids": [
+        "KB05"
+      ],
+      "prompt": "What is a transformer, and how does attention help it understand a customer message?",
+      "expected_concepts": [
+        "Transformer is a neural network architecture",
+        "Attention relates tokens to relevant contextual tokens",
+        "Context and position influence representation"
+      ],
+      "application_target": "Explain how context resolves an ambiguous word or reference.",
+      "common_misconception": "A transformer translates each word independently or all transformers have both an encoder and decoder.",
+      "review_links": [
+        {
+          "id": "KB05",
+          "topic": "Transformers",
+          "url": "https://www.youtube.com/watch?v=ZXiruGOCn9s"
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "difficulty": "basic",
+      "primary_topic": "KB06",
+      "source_ids": [
+        "KB06"
+      ],
+      "prompt": "What is a context window, and what happens if a conversation becomes too long?",
+      "expected_concepts": [
+        "Bounded amount of tokens available during processing",
+        "Instructions and conversation or documents occupy context",
+        "Excluded or buried information can be missed"
+      ],
+      "application_target": "Suggest selecting or re-supplying important context.",
+      "common_misconception": "The context window is permanent memory.",
+      "review_links": [
+        {
+          "id": "KB06",
+          "topic": "Context windows",
+          "url": "https://www.youtube.com/watch?v=-QVoIxEpFkM"
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "difficulty": "basic",
+      "primary_topic": "KB07",
+      "source_ids": [
+        "KB07"
+      ],
+      "prompt": "What is an AI hallucination, and how would you reduce the risk in a customer-facing answer?",
+      "expected_concepts": [
+        "Unsupported or incorrect generated information",
+        "Plausible token generation does not establish truth",
+        "Ground and verify against trusted sources"
+      ],
+      "application_target": "Give one concrete mitigation or escalation.",
+      "common_misconception": "A confident answer cannot be wrong.",
+      "review_links": [
+        {
+          "id": "KB07",
+          "topic": "Hallucinations",
+          "url": "https://www.youtube.com/watch?v=cfqtFvWOfg0"
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "difficulty": "basic",
+      "primary_topic": "KB08",
+      "source_ids": [
+        "KB08"
+      ],
+      "prompt": "How do deterministic business rules differ from probabilistic LLM outputs? Give an example.",
+      "expected_concepts": [
+        "Fixed rules return the same result for the same conditions",
+        "LLM generations may vary",
+        "Explicit rules suit strict decisions while models interpret ambiguity"
+      ],
+      "application_target": "Apply the contrast to a business decision.",
+      "common_misconception": "An agent is always more reliable than fixed rules.",
+      "review_links": [
+        {
+          "id": "KB08",
+          "topic": "Probabilistic vs deterministic outcomes",
+          "url": "https://www.youtube.com/watch?v=i1ZmNUbRGD4"
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "difficulty": "basic",
+      "primary_topic": "KB09",
+      "source_ids": [
+        "KB09"
+      ],
+      "prompt": "What is an embedding, and how could it help a customer support team search for related issues?",
+      "expected_concepts": [
+        "Numerical vector representation",
+        "Similarity can reflect semantic relationships",
+        "Semantically related text can match without exact words"
+      ],
+      "application_target": "Use a realistic semantic search example.",
+      "common_misconception": "Embeddings are encrypted copies of text or proof of factual truth.",
+      "review_links": [
+        {
+          "id": "KB09",
+          "topic": "Word embeddings",
+          "url": "https://www.youtube.com/watch?v=wgfSDrqYMJ4"
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "difficulty": "basic",
+      "primary_topic": "KB10",
+      "source_ids": [
+        "KB10"
+      ],
+      "prompt": "What is a vector database, and why might a company use one?",
+      "expected_concepts": [
+        "Stores and indexes embeddings",
+        "Similarity search retrieves nearby vectors",
+        "Original objects or metadata link results to evidence"
+      ],
+      "application_target": "Name a relevant use such as product documentation search.",
+      "common_misconception": "It trains the model every time a document is stored.",
+      "review_links": [
+        {
+          "id": "KB10",
+          "topic": "Vector databases",
+          "url": "https://www.youtube.com/watch?v=t9IDoenf-lo"
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "difficulty": "basic",
+      "primary_topic": "KB11",
+      "source_ids": [
+        "KB11"
+      ],
+      "prompt": "What is RAG, and why is it useful for answering questions about company policy?",
+      "expected_concepts": [
+        "Retrieves relevant evidence from an external source",
+        "Adds that evidence to the model's input before generation",
+        "Can update available knowledge without retraining weights"
+      ],
+      "application_target": "Explain how to use current approved policy and check the response.",
+      "common_misconception": "RAG guarantees correct answers or is identical to fine-tuning.",
+      "review_links": [
+        {
+          "id": "KB11",
+          "topic": "Retrieval-augmented generation (RAG)",
+          "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M"
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "difficulty": "basic",
+      "primary_topic": "KB12",
+      "source_ids": [
+        "KB12"
+      ],
+      "prompt": "What is the difference between prompt engineering and context engineering? Give an example.",
+      "expected_concepts": [
+        "Prompt engineering focuses on instructions and examples",
+        "Context engineering manages the broader supplied information",
+        "Relevance and selection matter more than simply adding volume"
+      ],
+      "application_target": "Give an example including facts or retrieval or tools.",
+      "common_misconception": "Context engineering is just a longer prompt.",
+      "review_links": [
+        {
+          "id": "KB12",
+          "topic": "Prompt versus context engineering",
+          "url": "https://www.youtube.com/watch?v=vD0E3EUb8-8"
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "difficulty": "basic",
+      "primary_topic": "KB13",
+      "source_ids": [
+        "KB13"
+      ],
+      "prompt": "What is tool calling, and how could an AI assistant check an order status?",
+      "expected_concepts": [
+        "Application exposes a defined tool and parameters",
+        "Model proposes a call and application executes it",
+        "Result returns to the model for response"
+      ],
+      "application_target": "Mention validated authorized order lookup rather than guessing.",
+      "common_misconception": "The LLM can access any system automatically.",
+      "review_links": [
+        {
+          "id": "KB13",
+          "topic": "Tool calling",
+          "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k"
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "difficulty": "basic",
+      "primary_topic": "KB14",
+      "source_ids": [
+        "KB14"
+      ],
+      "prompt": "What is the difference between MCP and an API in an AI integration?",
+      "expected_concepts": [
+        "API provides an interface to software capabilities",
+        "MCP standardizes discovery or access to tools and context",
+        "MCP can wrap existing APIs and requires permissions"
+      ],
+      "application_target": "Give a plausible use such as exposing approved CRM tools.",
+      "common_misconception": "MCP eliminates every API or grants unlimited access.",
+      "review_links": [
+        {
+          "id": "KB14",
+          "topic": "MCP and APIs",
+          "url": "https://www.youtube.com/watch?v=7j1t3UZA1TY"
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "difficulty": "basic",
+      "primary_topic": "KB15",
+      "source_ids": [
+        "KB15"
+      ],
+      "prompt": "What is an AI agent, and how is it different from a simple chatbot?",
+      "expected_concepts": [
+        "Pursues a goal through actions",
+        "Can plan or select tools and observe results",
+        "May iterate while bounded by permissions"
+      ],
+      "application_target": "Give a business workflow that goes beyond a single response.",
+      "common_misconception": "Any single-turn LLM reply is an autonomous agent.",
+      "review_links": [
+        {
+          "id": "KB15",
+          "topic": "AI agents",
+          "url": "https://www.youtube.com/watch?v=F8NKVhkZZWI"
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "difficulty": "basic",
+      "primary_topic": "KB16",
+      "source_ids": [
+        "KB16"
+      ],
+      "prompt": "What should a business define before building an AI-powered workflow?",
+      "expected_concepts": [
+        "Business objective and process",
+        "Inputs or tools and constraints",
+        "Exception handling and human oversight"
+      ],
+      "application_target": "Name a useful success measure for the workflow.",
+      "common_misconception": "Automation should be selected before defining the problem.",
+      "review_links": [
+        {
+          "id": "KB16",
+          "topic": "Business workflows",
+          "url": "https://www.youtube.com/watch?v=4Vg2aVtrX8k"
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "difficulty": "basic",
+      "primary_topic": "KB17",
+      "source_ids": [
+        "KB17"
+      ],
+      "prompt": "What is an agent skill, and why is it useful in a repeatable workplace task?",
+      "expected_concepts": [
+        "Reusable procedure describing when and how to perform a task",
+        "Can include instructions or supporting resources",
+        "Complements rather than replaces tools and factual knowledge"
+      ],
+      "application_target": "Give a repeatable task with a clear procedure.",
+      "common_misconception": "A skill is the same thing as an API or a fact.",
+      "review_links": [
+        {
+          "id": "KB17",
+          "topic": "Agent skills",
+          "url": "https://www.youtube.com/watch?v=Lg-meK5IU8Q"
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "difficulty": "basic",
+      "primary_topic": "KB18",
+      "source_ids": [
+        "KB18"
+      ],
+      "prompt": "Explain working, semantic, episodic and procedural memory using an AI support agent as an example.",
+      "expected_concepts": [
+        "Working memory is current context",
+        "Semantic memory stores reusable facts",
+        "Episodic stores past events and procedural stores how-to methods"
+      ],
+      "application_target": "Correctly map the four to support-agent examples.",
+      "common_misconception": "All four are stored in the LLM's parameters.",
+      "review_links": [
+        {
+          "id": "KB18",
+          "topic": "Four types of memory",
+          "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo"
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "difficulty": "basic",
+      "primary_topic": "KB19",
+      "source_ids": [
+        "KB19"
+      ],
+      "prompt": "What is a reasoning model, and when might a business use one instead of a simpler model?",
+      "expected_concepts": [
+        "Can spend more computation on complex multi-step reasoning",
+        "Still produces fallible model outputs",
+        "Trade-off between quality, cost and latency"
+      ],
+      "application_target": "Choose a suitable complex task and contrast a routine one.",
+      "common_misconception": "Reasoning models always produce correct answers.",
+      "review_links": [
+        {
+          "id": "KB19",
+          "topic": "Reasoning models",
+          "url": "https://www.youtube.com/watch?v=enLbj0igyx4"
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "difficulty": "basic",
+      "primary_topic": "KB20",
+      "source_ids": [
+        "KB20"
+      ],
+      "prompt": "What is an AI stack, and why is the language model only one part of it?",
+      "expected_concepts": [
+        "Model and infrastructure support computation",
+        "Data and orchestration support information and workflows",
+        "Application and operational controls enable real use"
+      ],
+      "application_target": "Identify how a business product depends on several layers.",
+      "common_misconception": "Deploying an LLM alone creates a complete reliable system.",
+      "review_links": [
+        {
+          "id": "KB20",
+          "topic": "Complete AI systems / AI stack",
+          "url": "https://www.youtube.com/watch?v=RRKwmeyIc24"
+        }
+      ]
+    },
+    {
+      "id": "Q21",
+      "difficulty": "basic",
+      "primary_topic": "KB21",
+      "source_ids": [
+        "KB21"
+      ],
+      "prompt": "What is prompt injection, and how can a company reduce the risk when its AI reads customer emails?",
+      "expected_concepts": [
+        "Untrusted text attempts to change intended model behaviour",
+        "Direct and indirect forms exist",
+        "External permissions and validation limit risky actions"
+      ],
+      "application_target": "Describe safe handling of incoming text as data and an approval gate.",
+      "common_misconception": "A stronger prompt makes injection impossible.",
+      "review_links": [
+        {
+          "id": "KB21",
+          "topic": "Prompt injection",
+          "url": "https://www.youtube.com/watch?v=jrHRe9lSqqA"
+        }
+      ]
+    },
+    {
+      "id": "Q22",
+      "difficulty": "basic",
+      "primary_topic": "KB22",
+      "source_ids": [
+        "KB22"
+      ],
+      "prompt": "What is an LLM benchmark, and what should a business remember when comparing scores?",
+      "expected_concepts": [
+        "Standardized tasks or samples and metrics",
+        "Scores compare defined capabilities under comparable setups",
+        "Results may not generalize to the local task"
+      ],
+      "application_target": "Recommend evaluation on representative business cases.",
+      "common_misconception": "The highest benchmark score means the model is best for every task.",
+      "review_links": [
+        {
+          "id": "KB22",
+          "topic": "Benchmarks",
+          "url": "https://www.youtube.com/watch?v=kDY4TodQwbg"
+        }
+      ]
+    },
+    {
+      "id": "Q23",
+      "difficulty": "basic",
+      "primary_topic": "KB23",
+      "source_ids": [
+        "KB23"
+      ],
+      "prompt": "What does LLM-as-a-judge mean, and what is one benefit and one limitation?",
+      "expected_concepts": [
+        "LLM evaluates outputs against criteria or pairwise",
+        "Scales qualitative review",
+        "Can be biased or inconsistent"
+      ],
+      "application_target": "Propose rubric calibration or human checks.",
+      "common_misconception": "An LLM judge is a perfectly objective evaluator.",
+      "review_links": [
+        {
+          "id": "KB23",
+          "topic": "LLM as a judge",
+          "url": "https://www.youtube.com/watch?v=trfUBIDeI1Y"
+        }
+      ]
+    },
+    {
+      "id": "Q24",
+      "difficulty": "basic",
+      "primary_topic": "KB24",
+      "source_ids": [
+        "KB24"
+      ],
+      "prompt": "What is explainable AI, and why might it matter to a manager reviewing a model decision?",
+      "expected_concepts": [
+        "Helps people understand decision factors or model behaviour",
+        "Supports accountability and scrutiny",
+        "Fluent explanations are not necessarily faithful"
+      ],
+      "application_target": "Describe how a manager could investigate an unexpected result.",
+      "common_misconception": "A plausible explanation proves the prediction is correct.",
+      "review_links": [
+        {
+          "id": "KB24",
+          "topic": "Explainability",
+          "url": "https://www.youtube.com/watch?v=jFHPEQi55Ko"
+        }
+      ]
+    },
+    {
+      "id": "Q25",
+      "difficulty": "basic",
+      "primary_topic": "KB25",
+      "source_ids": [
+        "KB25"
+      ],
+      "prompt": "What is synthetic data, and what are its benefits and limitations for testing AI?",
+      "expected_concepts": [
+        "Artificially generated data approximates selected real properties",
+        "Can create labelled test cases or reduce exposure of real records",
+        "Can miss variation or reproduce bias and needs validation"
+      ],
+      "application_target": "Give a realistic testing example.",
+      "common_misconception": "Synthetic data automatically eliminates privacy risk and bias.",
+      "review_links": [
+        {
+          "id": "KB25",
+          "topic": "Synthetic data",
+          "url": "https://www.youtube.com/watch?v=HIusawrGBN4"
+        }
+      ]
+    },
+    {
+      "id": "Q26",
+      "difficulty": "basic",
+      "primary_topic": "KB26",
+      "source_ids": [
+        "KB26"
+      ],
+      "prompt": "How should a business decide whether generative AI is the right technology for a problem?",
+      "expected_concepts": [
+        "Start with business needs and measurable value",
+        "Compare capabilities and alternative methods",
+        "Consider integration, skills, costs and risks"
+      ],
+      "application_target": "Explain a case where non-generative automation is preferable.",
+      "common_misconception": "Every business process should use a generative model.",
+      "review_links": [
+        {
+          "id": "KB26",
+          "topic": "Selecting business applications",
+          "url": "https://www.youtube.com/watch?v=C1ecR-sIE1A"
+        }
+      ]
+    },
+    {
+      "id": "Q27",
+      "difficulty": "intermediate",
+      "primary_topic": "KB01",
+      "source_ids": [
+        "KB01",
+        "KB03",
+        "KB07"
+      ],
+      "prompt": "A supplier assistant is trained on general text. Why might it invent a supplier's new product specification, and what would you change?",
+      "expected_concepts": [
+        "Pretraining is not a current supplier database",
+        "Next-token generation may be plausible but unsupported",
+        "External current information can be supplied during inference"
+      ],
+      "application_target": "Propose authoritative product documents and verify claims.",
+      "common_misconception": "Retraining is always necessary for a new fact.",
+      "review_links": [
+        {
+          "id": "KB01",
+          "topic": "Deep dive into LLMs (Karpathy)",
+          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI"
+        },
+        {
+          "id": "KB03",
+          "topic": "How LLMs work",
+          "url": "https://www.youtube.com/watch?v=5sLYAQS9sWQ"
+        },
+        {
+          "id": "KB07",
+          "topic": "Hallucinations",
+          "url": "https://www.youtube.com/watch?v=cfqtFvWOfg0"
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "difficulty": "advanced",
+      "primary_topic": "KB02",
+      "source_ids": [
+        "KB02",
+        "KB06",
+        "KB07",
+        "KB12"
+      ],
+      "prompt": "A chatbot gives a polished but invented policy reference and ignores a constraint from earlier in a long conversation. Diagnose the two failures using Anthropic's framework and propose targeted fixes.",
+      "expected_concepts": [
+        "Invented reference reflects prediction plus missing knowledge",
+        "Earlier constraint loss can reflect context and steerability",
+        "Different failures need different interventions"
+      ],
+      "application_target": "Retrieve approved evidence, re-supply constraint and verify before use.",
+      "common_misconception": "Retrying the same prompt automatically resolves both.",
+      "review_links": [
+        {
+          "id": "KB02",
+          "topic": "AI capabilities and limitations (Anthropic Academy)",
+          "url": "https://www.coursera.org/learn/ai-capabilities-and-limitations"
+        },
+        {
+          "id": "KB06",
+          "topic": "Context windows",
+          "url": "https://www.youtube.com/watch?v=-QVoIxEpFkM"
+        },
+        {
+          "id": "KB07",
+          "topic": "Hallucinations",
+          "url": "https://www.youtube.com/watch?v=cfqtFvWOfg0"
+        },
+        {
+          "id": "KB12",
+          "topic": "Prompt versus context engineering",
+          "url": "https://www.youtube.com/watch?v=vD0E3EUb8-8"
+        }
+      ]
+    },
+    {
+      "id": "Q29",
+      "difficulty": "intermediate",
+      "primary_topic": "KB03",
+      "source_ids": [
+        "KB03",
+        "KB01",
+        "KB05"
+      ],
+      "prompt": "Your manager says that a model learns from every prompt. How would you explain training versus inference and correct the claim?",
+      "expected_concepts": [
+        "Training changes learned weights",
+        "Inference predicts conditioned tokens using existing weights",
+        "Conversation context or application memory is different from training"
+      ],
+      "application_target": "Explain what would actually be needed to change model weights.",
+      "common_misconception": "All chat messages immediately become model parameters.",
+      "review_links": [
+        {
+          "id": "KB03",
+          "topic": "How LLMs work",
+          "url": "https://www.youtube.com/watch?v=5sLYAQS9sWQ"
+        },
+        {
+          "id": "KB01",
+          "topic": "Deep dive into LLMs (Karpathy)",
+          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI"
+        },
+        {
+          "id": "KB05",
+          "topic": "Transformers",
+          "url": "https://www.youtube.com/watch?v=ZXiruGOCn9s"
+        }
+      ]
+    },
+    {
+      "id": "Q30",
+      "difficulty": "advanced",
+      "primary_topic": "KB04",
+      "source_ids": [
+        "KB04",
+        "KB08",
+        "KB26"
+      ],
+      "prompt": "A retailer wants sales forecasts, product copy and strict discount eligibility. Which approach would you use for each and why?",
+      "expected_concepts": [
+        "Predictive ML/statistics suit numerical forecasts",
+        "Generative AI suits content drafting",
+        "Deterministic rules suit explicit eligibility"
+      ],
+      "application_target": "Justify the hybrid with accuracy, cost and governance trade-offs.",
+      "common_misconception": "One generative model should perform all three without checks.",
+      "review_links": [
+        {
+          "id": "KB04",
+          "topic": "AI, ML, deep learning and generative AI",
+          "url": "https://www.youtube.com/watch?v=qYNweeDHiyU"
+        },
+        {
+          "id": "KB08",
+          "topic": "Probabilistic vs deterministic outcomes",
+          "url": "https://www.youtube.com/watch?v=i1ZmNUbRGD4"
+        },
+        {
+          "id": "KB26",
+          "topic": "Selecting business applications",
+          "url": "https://www.youtube.com/watch?v=C1ecR-sIE1A"
+        }
+      ]
+    },
+    {
+      "id": "Q31",
+      "difficulty": "intermediate",
+      "primary_topic": "KB05",
+      "source_ids": [
+        "KB05",
+        "KB06",
+        "KB09"
+      ],
+      "prompt": "Why can a transformer handle the phrase 'charge the customer' differently from 'charge the battery', and what role does the context window play?",
+      "expected_concepts": [
+        "Token relationships are contextualized by attention",
+        "Meaning depends on surrounding tokens",
+        "Context limits what information can be considered"
+      ],
+      "application_target": "Explain the consequence when relevant earlier text is missing.",
+      "common_misconception": "Attention means perfect recall of all prior chats.",
+      "review_links": [
+        {
+          "id": "KB05",
+          "topic": "Transformers",
+          "url": "https://www.youtube.com/watch?v=ZXiruGOCn9s"
+        },
+        {
+          "id": "KB06",
+          "topic": "Context windows",
+          "url": "https://www.youtube.com/watch?v=-QVoIxEpFkM"
+        },
+        {
+          "id": "KB09",
+          "topic": "Word embeddings",
+          "url": "https://www.youtube.com/watch?v=wgfSDrqYMJ4"
+        }
+      ]
+    },
+    {
+      "id": "Q32",
+      "difficulty": "advanced",
+      "primary_topic": "KB06",
+      "source_ids": [
+        "KB06",
+        "KB02",
+        "KB12"
+      ],
+      "prompt": "An assistant keeps missing important clauses inside hundreds of pages of contracts. Redesign the context strategy and explain its limits.",
+      "expected_concepts": [
+        "Fixed token capacity and uneven long-context attention",
+        "Select or chunk relevant clauses and structure critical context",
+        "Retrieval or summarization may omit material and needs validation"
+      ],
+      "application_target": "Add a completeness/checkpoint method before any business decision.",
+      "common_misconception": "The largest available context window guarantees every clause is found.",
+      "review_links": [
+        {
+          "id": "KB06",
+          "topic": "Context windows",
+          "url": "https://www.youtube.com/watch?v=-QVoIxEpFkM"
+        },
+        {
+          "id": "KB02",
+          "topic": "AI capabilities and limitations (Anthropic Academy)",
+          "url": "https://www.coursera.org/learn/ai-capabilities-and-limitations"
+        },
+        {
+          "id": "KB12",
+          "topic": "Prompt versus context engineering",
+          "url": "https://www.youtube.com/watch?v=vD0E3EUb8-8"
+        }
+      ]
+    },
+    {
+      "id": "Q33",
+      "difficulty": "intermediate",
+      "primary_topic": "KB07",
+      "source_ids": [
+        "KB07",
+        "KB11",
+        "KB23"
+      ],
+      "prompt": "An AI creates a market report with a plausible but unverified statistic. What process would you use before sending the report?",
+      "expected_concepts": [
+        "Plausibility is not evidence",
+        "Retrieve or inspect authoritative original source",
+        "Check claim and communicate uncertainty or omit it"
+      ],
+      "application_target": "Include a human or independent verification step.",
+      "common_misconception": "A second LLM agreeing proves the statistic.",
+      "review_links": [
+        {
+          "id": "KB07",
+          "topic": "Hallucinations",
+          "url": "https://www.youtube.com/watch?v=cfqtFvWOfg0"
+        },
+        {
+          "id": "KB11",
+          "topic": "Retrieval-augmented generation (RAG)",
+          "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M"
+        },
+        {
+          "id": "KB23",
+          "topic": "LLM as a judge",
+          "url": "https://www.youtube.com/watch?v=trfUBIDeI1Y"
+        }
+      ]
+    },
+    {
+      "id": "Q34",
+      "difficulty": "advanced",
+      "primary_topic": "KB08",
+      "source_ids": [
+        "KB08",
+        "KB13",
+        "KB16"
+      ],
+      "prompt": "Design a refund workflow that handles ambiguous complaints but must enforce a strict return deadline.",
+      "expected_concepts": [
+        "LLM interprets unstructured request",
+        "Deterministic service enforces policy from authoritative inputs",
+        "Uncertainty and exceptions are escalated instead of unauthorized action"
+      ],
+      "application_target": "Explain validation, authorization and human review boundary.",
+      "common_misconception": "The agent can override eligibility rules based on its judgment.",
+      "review_links": [
+        {
+          "id": "KB08",
+          "topic": "Probabilistic vs deterministic outcomes",
+          "url": "https://www.youtube.com/watch?v=i1ZmNUbRGD4"
+        },
+        {
+          "id": "KB13",
+          "topic": "Tool calling",
+          "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k"
+        },
+        {
+          "id": "KB16",
+          "topic": "Business workflows",
+          "url": "https://www.youtube.com/watch?v=4Vg2aVtrX8k"
+        }
+      ]
+    },
+    {
+      "id": "Q35",
+      "difficulty": "intermediate",
+      "primary_topic": "KB09",
+      "source_ids": [
+        "KB09",
+        "KB10",
+        "KB11"
+      ],
+      "prompt": "Why can a vector search find a report even if the user's wording differs from the report's title, and why can it still fail?",
+      "expected_concepts": [
+        "Embeddings map semantic features into a compatible space",
+        "Similarity retrieves close representations",
+        "Similarity does not guarantee relevance or correctness"
+      ],
+      "application_target": "Give a mitigation such as metadata filtering or result checking.",
+      "common_misconception": "A nearby vector guarantees the report is correct.",
+      "review_links": [
+        {
+          "id": "KB09",
+          "topic": "Word embeddings",
+          "url": "https://www.youtube.com/watch?v=wgfSDrqYMJ4"
+        },
+        {
+          "id": "KB10",
+          "topic": "Vector databases",
+          "url": "https://www.youtube.com/watch?v=t9IDoenf-lo"
+        },
+        {
+          "id": "KB11",
+          "topic": "Retrieval-augmented generation (RAG)",
+          "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M"
+        }
+      ]
+    },
+    {
+      "id": "Q36",
+      "difficulty": "advanced",
+      "primary_topic": "KB10",
+      "source_ids": [
+        "KB10",
+        "KB09",
+        "KB11"
+      ],
+      "prompt": "A company wants a searchable knowledge assistant across many document collections. How would you design retrieval while ensuring that users only see allowed data?",
+      "expected_concepts": [
+        "Embed and index documents with provenance metadata",
+        "Query in compatible vector space and rank relevant chunks",
+        "Enforce document access permissions before results enter context"
+      ],
+      "application_target": "Add freshness, quality evaluation and source verification.",
+      "common_misconception": "Hiding forbidden text in the UI is sufficient access control.",
+      "review_links": [
+        {
+          "id": "KB10",
+          "topic": "Vector databases",
+          "url": "https://www.youtube.com/watch?v=t9IDoenf-lo"
+        },
+        {
+          "id": "KB09",
+          "topic": "Word embeddings",
+          "url": "https://www.youtube.com/watch?v=wgfSDrqYMJ4"
+        },
+        {
+          "id": "KB11",
+          "topic": "Retrieval-augmented generation (RAG)",
+          "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M"
+        }
+      ]
+    },
+    {
+      "id": "Q37",
+      "difficulty": "intermediate",
+      "primary_topic": "KB11",
+      "source_ids": [
+        "KB11",
+        "KB07",
+        "KB10",
+        "KB12"
+      ],
+      "prompt": "Describe a RAG pipeline for a company's employee handbook, from ingestion to answer, including what happens if no reliable evidence is found.",
+      "expected_concepts": [
+        "Ingest/chunk and index approved content",
+        "Retrieve relevant passages and add to context",
+        "Generate grounded answer with links or abstain when evidence missing"
+      ],
+      "application_target": "Explain updating the source and verifying retrieved passages.",
+      "common_misconception": "RAG changes model weights with each query.",
+      "review_links": [
+        {
+          "id": "KB11",
+          "topic": "Retrieval-augmented generation (RAG)",
+          "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M"
+        },
+        {
+          "id": "KB07",
+          "topic": "Hallucinations",
+          "url": "https://www.youtube.com/watch?v=cfqtFvWOfg0"
+        },
+        {
+          "id": "KB10",
+          "topic": "Vector databases",
+          "url": "https://www.youtube.com/watch?v=t9IDoenf-lo"
+        },
+        {
+          "id": "KB12",
+          "topic": "Prompt versus context engineering",
+          "url": "https://www.youtube.com/watch?v=vD0E3EUb8-8"
+        }
+      ]
+    },
+    {
+      "id": "Q38",
+      "difficulty": "advanced",
+      "primary_topic": "KB12",
+      "source_ids": [
+        "KB12",
+        "KB13",
+        "KB18"
+      ],
+      "prompt": "A travel-planning assistant receives a good prompt but books the wrong trip. Redesign its context rather than simply rewriting the prompt.",
+      "expected_concepts": [
+        "Prompt instructions are one part of context",
+        "Supply verified preferences, policies, current availability and tool state",
+        "Validate and constrain external actions"
+      ],
+      "application_target": "Add approval before booking or uncertainty escalation.",
+      "common_misconception": "A sufficiently detailed role prompt alone guarantees the correct booking.",
+      "review_links": [
+        {
+          "id": "KB12",
+          "topic": "Prompt versus context engineering",
+          "url": "https://www.youtube.com/watch?v=vD0E3EUb8-8"
+        },
+        {
+          "id": "KB13",
+          "topic": "Tool calling",
+          "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k"
+        },
+        {
+          "id": "KB18",
+          "topic": "Four types of memory",
+          "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo"
+        }
+      ]
+    },
+    {
+      "id": "Q39",
+      "difficulty": "intermediate",
+      "primary_topic": "KB13",
+      "source_ids": [
+        "KB13",
+        "KB14",
+        "KB21"
+      ],
+      "prompt": "A model claims it has checked inventory, but there is no inventory lookup result. How would a proper tool-calling workflow avoid this?",
+      "expected_concepts": [
+        "Provide a defined inventory lookup tool",
+        "Validate proposed call and execute authorized lookup",
+        "Return actual result and handle errors or missing data"
+      ],
+      "application_target": "Require evidence of success before claiming the item is available.",
+      "common_misconception": "The model's statement is proof of tool execution.",
+      "review_links": [
+        {
+          "id": "KB13",
+          "topic": "Tool calling",
+          "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k"
+        },
+        {
+          "id": "KB14",
+          "topic": "MCP and APIs",
+          "url": "https://www.youtube.com/watch?v=7j1t3UZA1TY"
+        },
+        {
+          "id": "KB21",
+          "topic": "Prompt injection",
+          "url": "https://www.youtube.com/watch?v=jrHRe9lSqqA"
+        }
+      ]
+    },
+    {
+      "id": "Q40",
+      "difficulty": "advanced",
+      "primary_topic": "KB14",
+      "source_ids": [
+        "KB14",
+        "KB13",
+        "KB20"
+      ],
+      "prompt": "Several AI applications need access to the same CRM and document tools. Compare a separate API integration for each with an MCP approach.",
+      "expected_concepts": [
+        "APIs expose underlying capabilities",
+        "MCP standardizes server capabilities and discovery across compatible clients",
+        "Authorization and validation remain necessary"
+      ],
+      "application_target": "Discuss integration benefits and a reasonable trade-off such as governance or maintenance.",
+      "common_misconception": "MCP replaces underlying data systems or authentication.",
+      "review_links": [
+        {
+          "id": "KB14",
+          "topic": "MCP and APIs",
+          "url": "https://www.youtube.com/watch?v=7j1t3UZA1TY"
+        },
+        {
+          "id": "KB13",
+          "topic": "Tool calling",
+          "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k"
+        },
+        {
+          "id": "KB20",
+          "topic": "Complete AI systems / AI stack",
+          "url": "https://www.youtube.com/watch?v=RRKwmeyIc24"
+        }
+      ]
+    },
+    {
+      "id": "Q41",
+      "difficulty": "intermediate",
+      "primary_topic": "KB15",
+      "source_ids": [
+        "KB15",
+        "KB16",
+        "KB13"
+      ],
+      "prompt": "Compare a chatbot that drafts an email with an agent that resolves a support ticket. What extra capabilities and controls does the agent need?",
+      "expected_concepts": [
+        "Agent selects or plans actions toward a goal",
+        "Uses tools and observes results iteratively",
+        "Needs bounded authority and exception handling"
+      ],
+      "application_target": "Explain when staff should approve a consequential action.",
+      "common_misconception": "More autonomy automatically makes the system safer.",
+      "review_links": [
+        {
+          "id": "KB15",
+          "topic": "AI agents",
+          "url": "https://www.youtube.com/watch?v=F8NKVhkZZWI"
+        },
+        {
+          "id": "KB16",
+          "topic": "Business workflows",
+          "url": "https://www.youtube.com/watch?v=4Vg2aVtrX8k"
+        },
+        {
+          "id": "KB13",
+          "topic": "Tool calling",
+          "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k"
+        }
+      ]
+    },
+    {
+      "id": "Q42",
+      "difficulty": "advanced",
+      "primary_topic": "KB16",
+      "source_ids": [
+        "KB16",
+        "KB08",
+        "KB22",
+        "KB23"
+      ],
+      "prompt": "Design a support-ticket workflow that can be piloted safely and evaluated against the current process.",
+      "expected_concepts": [
+        "Identify problem, baseline and suitable task boundaries",
+        "Define tools, deterministic constraints and exceptions",
+        "Evaluate representative cases and monitor failure or escalation"
+      ],
+      "application_target": "Specify a measurable quality KPI plus time or cost and review process.",
+      "common_misconception": "Faster response time alone proves successful automation.",
+      "review_links": [
+        {
+          "id": "KB16",
+          "topic": "Business workflows",
+          "url": "https://www.youtube.com/watch?v=4Vg2aVtrX8k"
+        },
+        {
+          "id": "KB08",
+          "topic": "Probabilistic vs deterministic outcomes",
+          "url": "https://www.youtube.com/watch?v=i1ZmNUbRGD4"
+        },
+        {
+          "id": "KB22",
+          "topic": "Benchmarks",
+          "url": "https://www.youtube.com/watch?v=kDY4TodQwbg"
+        },
+        {
+          "id": "KB23",
+          "topic": "LLM as a judge",
+          "url": "https://www.youtube.com/watch?v=trfUBIDeI1Y"
+        }
+      ]
+    },
+    {
+      "id": "Q43",
+      "difficulty": "intermediate",
+      "primary_topic": "KB17",
+      "source_ids": [
+        "KB17",
+        "KB13",
+        "KB18"
+      ],
+      "prompt": "Explain how an agent skill, tools and a knowledge file would work together in an interview simulator.",
+      "expected_concepts": [
+        "Skill contains repeatable interview procedure",
+        "Tools provide specific functions or access",
+        "Knowledge file provides facts for questions and evaluation"
+      ],
+      "application_target": "Describe loading only relevant instructions or references.",
+      "common_misconception": "A knowledge file alone automatically starts and manages interviews.",
+      "review_links": [
+        {
+          "id": "KB17",
+          "topic": "Agent skills",
+          "url": "https://www.youtube.com/watch?v=Lg-meK5IU8Q"
+        },
+        {
+          "id": "KB13",
+          "topic": "Tool calling",
+          "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k"
+        },
+        {
+          "id": "KB18",
+          "topic": "Four types of memory",
+          "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo"
+        }
+      ]
+    },
+    {
+      "id": "Q44",
+      "difficulty": "advanced",
+      "primary_topic": "KB18",
+      "source_ids": [
+        "KB18",
+        "KB02",
+        "KB17",
+        "KB11"
+      ],
+      "prompt": "Design memory for a support agent that remembers a user's current request, approved policies, prior cases and escalation procedure. What risks must be managed?",
+      "expected_concepts": [
+        "Map current context, facts, past experiences and procedures to four memory types",
+        "Use appropriate persistence and retrieval rather than relying on weights",
+        "Control access, deletion, staleness and relevance"
+      ],
+      "application_target": "Describe a retention limit or why unnecessary personal information should not be stored.",
+      "common_misconception": "Endless transcripts should be stored for every user.",
+      "review_links": [
+        {
+          "id": "KB18",
+          "topic": "Four types of memory",
+          "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo"
+        },
+        {
+          "id": "KB02",
+          "topic": "AI capabilities and limitations (Anthropic Academy)",
+          "url": "https://www.coursera.org/learn/ai-capabilities-and-limitations"
+        },
+        {
+          "id": "KB17",
+          "topic": "Agent skills",
+          "url": "https://www.youtube.com/watch?v=Lg-meK5IU8Q"
+        },
+        {
+          "id": "KB11",
+          "topic": "Retrieval-augmented generation (RAG)",
+          "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M"
+        }
+      ]
+    },
+    {
+      "id": "Q45",
+      "difficulty": "intermediate",
+      "primary_topic": "KB19",
+      "source_ids": [
+        "KB19",
+        "KB13",
+        "KB26"
+      ],
+      "prompt": "A team needs to summarize short emails and solve difficult scheduling problems. How would you decide when to use a reasoning model?",
+      "expected_concepts": [
+        "Complex multi-step task may benefit from extra reasoning compute",
+        "Simple summarization may not justify extra cost or delay",
+        "Reasoning outputs remain fallible"
+      ],
+      "application_target": "Use a calculation/constraint solver or checker where precision matters.",
+      "common_misconception": "Reasoning models replace deterministic calculation tools in all cases.",
+      "review_links": [
+        {
+          "id": "KB19",
+          "topic": "Reasoning models",
+          "url": "https://www.youtube.com/watch?v=enLbj0igyx4"
+        },
+        {
+          "id": "KB13",
+          "topic": "Tool calling",
+          "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k"
+        },
+        {
+          "id": "KB26",
+          "topic": "Selecting business applications",
+          "url": "https://www.youtube.com/watch?v=C1ecR-sIE1A"
+        }
+      ]
+    },
+    {
+      "id": "Q46",
+      "difficulty": "advanced",
+      "primary_topic": "KB20",
+      "source_ids": [
+        "KB20",
+        "KB11",
+        "KB13",
+        "KB21"
+      ],
+      "prompt": "Sketch an architecture for an AI interview website that asks questions from course materials, accepts answers and evaluates them.",
+      "expected_concepts": [
+        "Application collects answers and backend manages session state",
+        "Model uses curated knowledge and orchestration for generation or evaluation",
+        "Infrastructure, access controls and validated outputs are separate layers"
+      ],
+      "application_target": "Explain how API credentials stay server-side and how turns are enforced.",
+      "common_misconception": "The browser should embed a secret key or trust the model to enforce the whole flow.",
+      "review_links": [
+        {
+          "id": "KB20",
+          "topic": "Complete AI systems / AI stack",
+          "url": "https://www.youtube.com/watch?v=RRKwmeyIc24"
+        },
+        {
+          "id": "KB11",
+          "topic": "Retrieval-augmented generation (RAG)",
+          "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M"
+        },
+        {
+          "id": "KB13",
+          "topic": "Tool calling",
+          "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k"
+        },
+        {
+          "id": "KB21",
+          "topic": "Prompt injection",
+          "url": "https://www.youtube.com/watch?v=jrHRe9lSqqA"
+        }
+      ]
+    },
+    {
+      "id": "Q47",
+      "difficulty": "intermediate",
+      "primary_topic": "KB21",
+      "source_ids": [
+        "KB21",
+        "KB11",
+        "KB13"
+      ],
+      "prompt": "An AI agent reads an external document containing irrelevant instructions to change company records. What is the risk and how should the workflow respond?",
+      "expected_concepts": [
+        "Untrusted retrieved text can be indirect prompt injection",
+        "Treat document as data and isolate it from trusted instructions",
+        "Restrict permissions, validate calls and require approval"
+      ],
+      "application_target": "Explain that the agent must not change records based solely on document text.",
+      "common_misconception": "Retrieved text automatically has the same authority as system instructions.",
+      "review_links": [
+        {
+          "id": "KB21",
+          "topic": "Prompt injection",
+          "url": "https://www.youtube.com/watch?v=jrHRe9lSqqA"
+        },
+        {
+          "id": "KB11",
+          "topic": "Retrieval-augmented generation (RAG)",
+          "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M"
+        },
+        {
+          "id": "KB13",
+          "topic": "Tool calling",
+          "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k"
+        }
+      ]
+    },
+    {
+      "id": "Q48",
+      "difficulty": "advanced",
+      "primary_topic": "KB22",
+      "source_ids": [
+        "KB22",
+        "KB23",
+        "KB26"
+      ],
+      "prompt": "Two models have similar public benchmark scores. Design a practical evaluation for selecting one for a customer-support application.",
+      "expected_concepts": [
+        "Use representative holdout business tasks and clear expectations",
+        "Compare consistent settings and relevant accuracy/quality and safety metrics",
+        "Consider local cost, latency and failure patterns rather than one benchmark"
+      ],
+      "application_target": "Include independent or human-reviewed calibration and difficult cases.",
+      "common_misconception": "The public score alone determines the winner.",
+      "review_links": [
+        {
+          "id": "KB22",
+          "topic": "Benchmarks",
+          "url": "https://www.youtube.com/watch?v=kDY4TodQwbg"
+        },
+        {
+          "id": "KB23",
+          "topic": "LLM as a judge",
+          "url": "https://www.youtube.com/watch?v=trfUBIDeI1Y"
+        },
+        {
+          "id": "KB26",
+          "topic": "Selecting business applications",
+          "url": "https://www.youtube.com/watch?v=C1ecR-sIE1A"
+        }
+      ]
+    },
+    {
+      "id": "Q49",
+      "difficulty": "intermediate",
+      "primary_topic": "KB23",
+      "source_ids": [
+        "KB23",
+        "KB22",
+        "KB24"
+      ],
+      "prompt": "How would you make an LLM judge more reliable when grading two candidate answers to the same question?",
+      "expected_concepts": [
+        "Use explicit criteria and compare against supplied evidence",
+        "Control or test position and verbosity biases",
+        "Calibrate against independent human judgments"
+      ],
+      "application_target": "Explain how to handle conflicting judgments or uncertain cases.",
+      "common_misconception": "Longer answers always deserve higher scores.",
+      "review_links": [
+        {
+          "id": "KB23",
+          "topic": "LLM as a judge",
+          "url": "https://www.youtube.com/watch?v=trfUBIDeI1Y"
+        },
+        {
+          "id": "KB22",
+          "topic": "Benchmarks",
+          "url": "https://www.youtube.com/watch?v=kDY4TodQwbg"
+        },
+        {
+          "id": "KB24",
+          "topic": "Explainability",
+          "url": "https://www.youtube.com/watch?v=jFHPEQi55Ko"
+        }
+      ]
+    },
+    {
+      "id": "Q50",
+      "difficulty": "advanced",
+      "primary_topic": "KB24",
+      "source_ids": [
+        "KB24",
+        "KB22",
+        "KB16"
+      ],
+      "prompt": "A manager receives a suspiciously high number of false alerts from an AI system. How would explainability help diagnose the problem?",
+      "expected_concepts": [
+        "Inspect influential factors and specific outcomes",
+        "Compare performance on current versus validation data and investigate drift/bias",
+        "Distinguish faithful evidence from unsupported generated rationales"
+      ],
+      "application_target": "Propose actionable monitoring, independent validation and human oversight.",
+      "common_misconception": "A convincing rationale means the model has no problem.",
+      "review_links": [
+        {
+          "id": "KB24",
+          "topic": "Explainability",
+          "url": "https://www.youtube.com/watch?v=jFHPEQi55Ko"
+        },
+        {
+          "id": "KB22",
+          "topic": "Benchmarks",
+          "url": "https://www.youtube.com/watch?v=kDY4TodQwbg"
+        },
+        {
+          "id": "KB16",
+          "topic": "Business workflows",
+          "url": "https://www.youtube.com/watch?v=4Vg2aVtrX8k"
+        }
+      ]
+    },
+    {
+      "id": "Q51",
+      "difficulty": "intermediate",
+      "primary_topic": "KB25",
+      "source_ids": [
+        "KB25",
+        "KB22",
+        "KB21"
+      ],
+      "prompt": "How could you use synthetic support tickets to test an AI assistant without relying on actual customer records, and what must still be checked?",
+      "expected_concepts": [
+        "Generate representative labelled fictional scenarios",
+        "Include rare/error cases while protecting sensitive information",
+        "Validate realism, bias and transfer to real-world evidence"
+      ],
+      "application_target": "Use approved or anonymized holdout cases and check for leakage.",
+      "common_misconception": "Synthetic records guarantee perfect privacy and evaluation.",
+      "review_links": [
+        {
+          "id": "KB25",
+          "topic": "Synthetic data",
+          "url": "https://www.youtube.com/watch?v=HIusawrGBN4"
+        },
+        {
+          "id": "KB22",
+          "topic": "Benchmarks",
+          "url": "https://www.youtube.com/watch?v=kDY4TodQwbg"
+        },
+        {
+          "id": "KB21",
+          "topic": "Prompt injection",
+          "url": "https://www.youtube.com/watch?v=jrHRe9lSqqA"
+        }
+      ]
+    },
+    {
+      "id": "Q52",
+      "difficulty": "advanced",
+      "primary_topic": "KB26",
+      "source_ids": [
+        "KB26",
+        "KB04",
+        "KB08",
+        "KB16"
+      ],
+      "prompt": "A company wants AI for every department. How would you prioritize the first project and avoid unnecessary generative AI?",
+      "expected_concepts": [
+        "Begin with measurable business needs and baseline",
+        "Compare simpler rules, predictive ML, generative approaches and human process",
+        "Assess capabilities, integration, skills, costs and risks"
+      ],
+      "application_target": "Propose a bounded pilot with quality and value criteria.",
+      "common_misconception": "Adopting AI everywhere is the goal regardless of business benefit.",
+      "review_links": [
+        {
+          "id": "KB26",
+          "topic": "Selecting business applications",
+          "url": "https://www.youtube.com/watch?v=C1ecR-sIE1A"
+        },
+        {
+          "id": "KB04",
+          "topic": "AI, ML, deep learning and generative AI",
+          "url": "https://www.youtube.com/watch?v=qYNweeDHiyU"
+        },
+        {
+          "id": "KB08",
+          "topic": "Probabilistic vs deterministic outcomes",
+          "url": "https://www.youtube.com/watch?v=i1ZmNUbRGD4"
+        },
+        {
+          "id": "KB16",
+          "topic": "Business workflows",
+          "url": "https://www.youtube.com/watch?v=4Vg2aVtrX8k"
+        }
+      ]
+    }
+  ]
+}
